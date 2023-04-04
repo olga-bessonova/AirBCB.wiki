@@ -1,6 +1,6 @@
 Welcome to the airbnb wiki!
 
-[Live Page](https://olga-bessonova.github.io/AirBBC/)
+[Live Page](https://airbbc.onrender.com)
 
 # AirBBC Design Documents
 
