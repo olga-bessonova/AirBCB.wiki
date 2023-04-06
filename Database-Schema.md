@@ -23,6 +23,7 @@
 |`id`          | bigint    | not null, primary key |
 |`user_id`     | bigint    | not null, foreign key |
 |`place_type`  | string    | not null              |
+|`feature`     | string    | not null              |
 |`num_of_bath` | integer   | not null              |
 |`num_of_bed`  | integer   | not null              |
 |`max_guests`  | integer   | not null              |
