@@ -29,8 +29,8 @@
 |`max_guests`  | integer   | not null              |
 | `city`       | string    | not null, indexed     |
 | `country`    | string    | not null, indexed     |
-| `latitude`   | string    | not null, indexed     |
-| `longitude`  | string    | not null, indexed     |
+| `latitude`   | float     | not null              |
+| `longitude`  | float     | not null              |
 | `price`      | float     | not null              |
 | `images`     | url       | not null              |
 | `description`| text      | not null              |
