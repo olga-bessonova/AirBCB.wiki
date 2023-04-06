@@ -2,6 +2,8 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | bigint    | not null, primary key     |
+| `first_name`      | bigint    | not null                  |
+| `last_name`       | bigint    | not null                  |
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -21,6 +23,9 @@
 |`id`          | bigint    | not null, primary key |
 |`user_id`     | bigint    | not null, foreign key |
 |`place_type`  | string    | not null              |
+|`num_of_bath` | integer   | not null              |
+|`num_of_bed`  | integer   | not null              |
+|`max_guests`  | integer   | not null              |
 | `city`       | string    | not null, indexed     |
 | `country`    | string    | not null, indexed     |
 | `latitude`   | string    | not null, indexed     |
