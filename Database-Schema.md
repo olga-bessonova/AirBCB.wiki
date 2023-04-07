@@ -32,7 +32,8 @@
 | `latitude`   | float     | not null              |
 | `longitude`  | float     | not null              |
 | `price`      | float     | not null              |
-| `images`     | url       | not null              |
+| `image`      | string    | not null              |
+| `title`      | string    | not null              |
 | `description`| text      | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
