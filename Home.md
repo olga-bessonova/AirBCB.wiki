@@ -1,6 +1,6 @@
 Welcome to the airbnb wiki!
 
-[Live Page](https://airbbc.onrender.com)
+[Live Page](https://airbcb.onrender.com)
 
 # AirBBC Design Documents
 
